@@ -103,6 +103,7 @@ public class ReusableMethods {
 		
 		WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(90));
 		wait.until(ExpectedConditions.visibilityOf(ele));
+		System.out.println("Shan");
 
 	}
 	
